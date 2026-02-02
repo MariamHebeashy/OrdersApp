@@ -5,6 +5,17 @@ It demonstrates payment processing, extensible payment gateway integration, and 
 
 ---
 
+## API Documentation (Postman)
+
+The API endpoints for this application are documented using **Postman**.
+
+You can view and test the full collection (including authentication and payment flows) using the link below:
+
+👉 **Postman Documentation:**
+https://documenter.getpostman.com/view/26437027/2sBXc7JiPC
+
+---
+
 ## Setup Instructions
 
 ### Prerequisites
